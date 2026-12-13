@@ -1,0 +1,3465 @@
+{
+  "version": "5.1.1",
+  "attribution": "apimodels.app CC-BY-4.0; prompts belong to creators",
+  "cases": [
+    {
+      "id": "MV001",
+      "title": "午后居家·落地镜与黑猫",
+      "author": "@beizhi606",
+      "category": "多镜卡点参考表",
+      "tags": [
+        "转场:多镜卡点",
+        "题材:参考表模板",
+        "光线:午后",
+        "场景:宠物猫"
+      ],
+      "length": "10 s",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/multi-shot-reference/MV001.md",
+      "x_url": "https://x.com/beizhi606/status/2113504588393566336"
+    },
+    {
+      "id": "MV002",
+      "title": "高架桥下广场·黄金时刻",
+      "author": "@beizhi606",
+      "category": "多镜卡点参考表",
+      "tags": [
+        "转场:多镜卡点",
+        "题材:参考表模板",
+        "光线:黄金时刻"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/multi-shot-reference/MV002.md",
+      "x_url": "https://x.com/beizhi606/status/2113823150815453207"
+    },
+    {
+      "id": "MV003",
+      "title": "公寓客厅·沙发区 A",
+      "author": "@beizhi606",
+      "category": "多镜卡点参考表",
+      "tags": [
+        "转场:多镜卡点",
+        "题材:参考表模板",
+        "场景:客厅"
+      ],
+      "length": "10 s",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/multi-shot-reference/MV003.md",
+      "x_url": "https://x.com/beizhi606/status/2113939986546327674"
+    },
+    {
+      "id": "MV004",
+      "title": "高档小区户外广场",
+      "author": "@beizhi606",
+      "category": "多镜卡点参考表",
+      "tags": [
+        "转场:多镜卡点",
+        "题材:参考表模板"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/multi-shot-reference/MV004.md",
+      "x_url": "https://x.com/beizhi606/status/2114116645396598985"
+    },
+    {
+      "id": "MV005",
+      "title": "居家厨房走到客厅",
+      "author": "@beizhi606",
+      "category": "多镜卡点参考表",
+      "tags": [
+        "转场:多镜卡点",
+        "题材:参考表模板",
+        "场景:客厅",
+        "场景:厨房"
+      ],
+      "length": "10 s",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/multi-shot-reference/MV005.md",
+      "x_url": "https://x.com/beizhi606/status/2114281614973010122"
+    },
+    {
+      "id": "MV006",
+      "title": "公寓客厅·沙发区 B",
+      "author": "@beizhi606",
+      "category": "多镜卡点参考表",
+      "tags": [
+        "转场:多镜卡点",
+        "题材:参考表模板",
+        "场景:客厅"
+      ],
+      "length": "10 s",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/multi-shot-reference/MV006.md",
+      "x_url": "https://x.com/beizhi606/status/2114525481945153921"
+    },
+    {
+      "id": "MV007",
+      "title": "地毯侧躺·贴地自拍",
+      "author": "@beizhi606",
+      "category": "多镜卡点参考表",
+      "tags": [
+        "转场:多镜卡点",
+        "题材:参考表模板",
+        "摄影机运动:自拍"
+      ],
+      "length": "10 s",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/multi-shot-reference/MV007.md",
+      "x_url": "https://x.com/beizhi606/status/2114731091450097970"
+    },
+    {
+      "id": "MV008",
+      "title": "小区步道·午后树影",
+      "author": "@beizhi606",
+      "category": "多镜卡点参考表",
+      "tags": [
+        "转场:多镜卡点",
+        "题材:参考表模板",
+        "光线:午后",
+        "光线:树影"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/multi-shot-reference/MV008.md",
+      "x_url": "https://x.com/beizhi606/status/2114963539811303572"
+    },
+    {
+      "id": "MV009",
+      "title": "法式甜品店·下午茶",
+      "author": "@sinvlo233",
+      "category": "多镜卡点参考表",
+      "tags": [
+        "转场:多镜卡点",
+        "题材:参考表模板"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/multi-shot-reference/MV009.md",
+      "x_url": "https://x.com/sinvlo233/status/2114990404622008734"
+    },
+    {
+      "id": "MV010",
+      "title": "欧式客厅·壁炉夜",
+      "author": "@beizhi606",
+      "category": "多镜卡点参考表",
+      "tags": [
+        "转场:多镜卡点",
+        "题材:参考表模板",
+        "光线:夜景",
+        "场景:客厅"
+      ],
+      "length": "10 s",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/multi-shot-reference/MV010.md",
+      "x_url": "https://x.com/beizhi606/status/2115034789447438791"
+    },
+    {
+      "id": "MV011",
+      "title": "苏州园林·月洞门",
+      "author": "@sinvlo233",
+      "category": "多镜卡点参考表",
+      "tags": [
+        "转场:多镜卡点",
+        "题材:参考表模板"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/multi-shot-reference/MV011.md",
+      "x_url": "https://x.com/sinvlo233/status/2115116836211847374"
+    },
+    {
+      "id": "MV012",
+      "title": "地铁车厢",
+      "author": "@beizhi606",
+      "category": "多镜卡点参考表",
+      "tags": [
+        "转场:多镜卡点",
+        "题材:参考表模板",
+        "场景:地铁"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/multi-shot-reference/MV012.md",
+      "x_url": "https://x.com/beizhi606/status/2115301628387655983"
+    },
+    {
+      "id": "MV013",
+      "title": "参考视频换人·卧室自拍",
+      "author": "@sinvlo233",
+      "category": "多镜卡点参考表",
+      "tags": [
+        "转场:多镜卡点",
+        "题材:参考表模板",
+        "场景:卧室",
+        "摄影机运动:自拍",
+        "题材:参考图驱动"
+      ],
+      "length": "10.11 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/multi-shot-reference/MV013.md",
+      "x_url": "https://x.com/sinvlo233/status/2115343148625105289"
+    },
+    {
+      "id": "MV014",
+      "title": "地下通道·站立展示一镜到底",
+      "author": "@beizhi606",
+      "category": "多镜卡点参考表",
+      "tags": [
+        "转场:多镜卡点",
+        "题材:参考表模板",
+        "摄影机运动:一镜到底"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/multi-shot-reference/MV014.md",
+      "x_url": "https://x.com/beizhi606/status/2115396536498815192"
+    },
+    {
+      "id": "MV015",
+      "title": "工业风建筑·黑色连体衣 8 镜",
+      "author": "@beizhi606",
+      "category": "多镜卡点参考表",
+      "tags": [
+        "转场:多镜卡点",
+        "题材:参考表模板"
+      ],
+      "length": "10 s",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/multi-shot-reference/MV015.md",
+      "x_url": "https://x.com/beizhi606/status/2115498819223973934"
+    },
+    {
+      "id": "MV016",
+      "title": "草地到黄金时刻人行道",
+      "author": "@sinvlo233",
+      "category": "多镜卡点参考表",
+      "tags": [
+        "转场:多镜卡点",
+        "题材:参考表模板",
+        "光线:黄金时刻"
+      ],
+      "length": "8.01 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/multi-shot-reference/MV016.md",
+      "x_url": "https://x.com/sinvlo233/status/2115629982953427208"
+    },
+    {
+      "id": "MV017",
+      "title": "白瓷砖通道·冷色调",
+      "author": "@beizhi606",
+      "category": "多镜卡点参考表",
+      "tags": [
+        "转场:多镜卡点",
+        "题材:参考表模板",
+        "光线:冷色调"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/multi-shot-reference/MV017.md",
+      "x_url": "https://x.com/beizhi606/status/2115632014300966950"
+    },
+    {
+      "id": "MV018",
+      "title": "地下停车场·冷光",
+      "author": "@beizhi606",
+      "category": "多镜卡点参考表",
+      "tags": [
+        "转场:多镜卡点",
+        "题材:参考表模板",
+        "光线:冷光",
+        "场景:停车场"
+      ],
+      "length": "10 s",
+      "aspect": "4:3",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/multi-shot-reference/MV018.md",
+      "x_url": "https://x.com/beizhi606/status/2115743677985542411"
+    },
+    {
+      "id": "MV019",
+      "title": "夜晚停车场·UNO +2 卡牌",
+      "author": "@beizhi606",
+      "category": "多镜卡点参考表",
+      "tags": [
+        "转场:多镜卡点",
+        "题材:参考表模板",
+        "光线:夜景",
+        "场景:停车场"
+      ],
+      "length": "10 s",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/multi-shot-reference/MV019.md",
+      "x_url": "https://x.com/beizhi606/status/2115886145427108239"
+    },
+    {
+      "id": "MV020",
+      "title": "老楼道与阳台·仰拍",
+      "author": "@beizhi606",
+      "category": "多镜卡点参考表",
+      "tags": [
+        "转场:多镜卡点",
+        "题材:参考表模板",
+        "场景:阳台",
+        "摄影机运动:仰拍"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/multi-shot-reference/MV020.md",
+      "x_url": "https://x.com/beizhi606/status/2116083343238513062"
+    },
+    {
+      "id": "MV021",
+      "title": "红墙宫门·红大衣卡点",
+      "author": "@sinvlo233",
+      "category": "多镜卡点参考表",
+      "tags": [
+        "转场:多镜卡点",
+        "题材:参考表模板",
+        "转场:卡点"
+      ],
+      "length": "8 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/multi-shot-reference/MV021.md",
+      "x_url": "https://x.com/sinvlo233/status/2116130531507335651"
+    },
+    {
+      "id": "MV022",
+      "title": "枕边自拍·新视角",
+      "author": "@beizhi606",
+      "category": "多镜卡点参考表",
+      "tags": [
+        "转场:多镜卡点",
+        "题材:参考表模板",
+        "摄影机运动:自拍"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/multi-shot-reference/MV022.md",
+      "x_url": "https://x.com/beizhi606/status/2116160485544567010"
+    },
+    {
+      "id": "MV023",
+      "title": "蓝调时刻·闪光灯人像",
+      "author": "@beizhi606",
+      "category": "多镜卡点参考表",
+      "tags": [
+        "转场:多镜卡点",
+        "题材:参考表模板",
+        "光线:蓝调时刻",
+        "光线:闪光灯"
+      ],
+      "length": "10 s",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/multi-shot-reference/MV023.md",
+      "x_url": "https://x.com/beizhi606/status/2116335801433002267"
+    },
+    {
+      "id": "MV024",
+      "title": "夜晚酒吧·鸡尾酒",
+      "author": "@beizhi606",
+      "category": "多镜卡点参考表",
+      "tags": [
+        "转场:多镜卡点",
+        "题材:参考表模板",
+        "光线:夜景",
+        "场景:酒吧"
+      ],
+      "length": "10 s",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/multi-shot-reference/MV024.md",
+      "x_url": "https://x.com/beizhi606/status/2116373490811163022"
+    },
+    {
+      "id": "MV025",
+      "title": "西部牛仔·傍晚营地",
+      "author": "@beizhi606",
+      "category": "多镜卡点参考表",
+      "tags": [
+        "转场:多镜卡点",
+        "题材:参考表模板"
+      ],
+      "length": "10 s",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/multi-shot-reference/MV025.md",
+      "x_url": "https://x.com/beizhi606/status/2116546724382789884"
+    },
+    {
+      "id": "MV026",
+      "title": "黑白天鹅·派对入场",
+      "author": "@sinvlo233",
+      "category": "多镜卡点参考表",
+      "tags": [
+        "转场:多镜卡点",
+        "题材:参考表模板"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/multi-shot-reference/MV026.md",
+      "x_url": "https://x.com/sinvlo233/status/2116583181923291370"
+    },
+    {
+      "id": "MV027",
+      "title": "高铁二等座车厢",
+      "author": "@sinvlo233",
+      "category": "多镜卡点参考表",
+      "tags": [
+        "转场:多镜卡点",
+        "题材:参考表模板",
+        "场景:高铁"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/multi-shot-reference/MV027.md",
+      "x_url": "https://x.com/sinvlo233/status/2116594198405402737"
+    },
+    {
+      "id": "MV028",
+      "title": "时尚模特电影短片",
+      "author": "@qingshuzuo",
+      "category": "多镜卡点参考表",
+      "tags": [
+        "转场:多镜卡点",
+        "题材:参考表模板"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/multi-shot-reference/MV028.md",
+      "x_url": "https://x.com/qingshuzuo/status/2116862420400607716"
+    },
+    {
+      "id": "MV029",
+      "title": "现代卧室·落地窗",
+      "author": "@beizhi606",
+      "category": "多镜卡点参考表",
+      "tags": [
+        "转场:多镜卡点",
+        "题材:参考表模板",
+        "场景:卧室"
+      ],
+      "length": "10 s",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/multi-shot-reference/MV029.md",
+      "x_url": "https://x.com/beizhi606/status/2116906985291444667"
+    },
+    {
+      "id": "MV030",
+      "title": "行驶中的火车·4 镜",
+      "author": "@beizhi606",
+      "category": "多镜卡点参考表",
+      "tags": [
+        "转场:多镜卡点",
+        "题材:参考表模板",
+        "场景:火车"
+      ],
+      "length": "10 s",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/multi-shot-reference/MV030.md",
+      "x_url": "https://x.com/beizhi606/status/2117139486895386744"
+    },
+    {
+      "id": "MV031",
+      "title": "山顶木栏杆·晴空广角",
+      "author": "@beizhi606",
+      "category": "多镜卡点参考表",
+      "tags": [
+        "转场:多镜卡点",
+        "题材:参考表模板",
+        "摄影机运动:广角"
+      ],
+      "length": "10 s",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/multi-shot-reference/MV031.md",
+      "x_url": "https://x.com/beizhi606/status/2117265988509155445"
+    },
+    {
+      "id": "MV032",
+      "title": "玄关等你回家",
+      "author": "@7998l201",
+      "category": "男友POV",
+      "tags": [
+        "摄影机运动:POV第一视角",
+        "情绪:亲密"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/boyfriend-pov/MV032.md",
+      "x_url": "https://x.com/7998l201/status/2105677515444691177"
+    },
+    {
+      "id": "MV033",
+      "title": "深夜客厅·小龙虾之夜",
+      "author": "@7998l201",
+      "category": "男友POV",
+      "tags": [
+        "摄影机运动:POV第一视角",
+        "情绪:亲密",
+        "光线:夜景",
+        "场景:客厅"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/boyfriend-pov/MV033.md",
+      "x_url": "https://x.com/7998l201/status/2105680036309483529"
+    },
+    {
+      "id": "MV034",
+      "title": "夜宵后三局两胜",
+      "author": "@7998l201",
+      "category": "男友POV",
+      "tags": [
+        "摄影机运动:POV第一视角",
+        "情绪:亲密",
+        "光线:夜景"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/boyfriend-pov/MV034.md",
+      "x_url": "https://x.com/7998l201/status/2105684399866159339"
+    },
+    {
+      "id": "MV035",
+      "title": "阳台夜风（第 4 集）",
+      "author": "@7998l201",
+      "category": "男友POV",
+      "tags": [
+        "摄影机运动:POV第一视角",
+        "情绪:亲密",
+        "光线:夜景",
+        "场景:阳台"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/boyfriend-pov/MV035.md",
+      "x_url": "https://x.com/7998l201/status/2106035377148723204"
+    },
+    {
+      "id": "MV036",
+      "title": "你的衬衫（第 5 集）",
+      "author": "@7998l201",
+      "category": "男友POV",
+      "tags": [
+        "摄影机运动:POV第一视角",
+        "情绪:亲密"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/boyfriend-pov/MV036.md",
+      "x_url": "https://x.com/7998l201/status/2106052875604361550"
+    },
+    {
+      "id": "MV037",
+      "title": "撒娇三连（第 13 集）",
+      "author": "@7998l201",
+      "category": "男友POV",
+      "tags": [
+        "摄影机运动:POV第一视角",
+        "情绪:亲密",
+        "情绪:撒娇"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/boyfriend-pov/MV037.md",
+      "x_url": "https://x.com/7998l201/status/2106184006035493208"
+    },
+    {
+      "id": "MV038",
+      "title": "雨天共撑一把伞",
+      "author": "@7998l201",
+      "category": "男友POV",
+      "tags": [
+        "摄影机运动:POV第一视角",
+        "情绪:亲密",
+        "场景:雨天"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/boyfriend-pov/MV038.md",
+      "x_url": "https://x.com/7998l201/status/2106185393574203745"
+    },
+    {
+      "id": "MV039",
+      "title": "客厅舞会·踩脚背",
+      "author": "@7998l201",
+      "category": "男友POV",
+      "tags": [
+        "摄影机运动:POV第一视角",
+        "情绪:亲密",
+        "场景:客厅",
+        "人物动作:舞蹈"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/boyfriend-pov/MV039.md",
+      "x_url": "https://x.com/7998l201/status/2106386425252073486"
+    },
+    {
+      "id": "MV040",
+      "title": "白衬衫的早晨",
+      "author": "@7998l201",
+      "category": "男友POV",
+      "tags": [
+        "摄影机运动:POV第一视角",
+        "情绪:亲密",
+        "光线:清晨"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/boyfriend-pov/MV040.md",
+      "x_url": "https://x.com/7998l201/status/2106398601324978451"
+    },
+    {
+      "id": "MV041",
+      "title": "出门前帮她扣鞋",
+      "author": "@7998l201",
+      "category": "男友POV",
+      "tags": [
+        "摄影机运动:POV第一视角",
+        "情绪:亲密"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/boyfriend-pov/MV041.md",
+      "x_url": "https://x.com/7998l201/status/2106557061454803234"
+    },
+    {
+      "id": "MV042",
+      "title": "连狗的醋都吃",
+      "author": "@7998l201",
+      "category": "男友POV",
+      "tags": [
+        "摄影机运动:POV第一视角",
+        "情绪:亲密"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/boyfriend-pov/MV042.md",
+      "x_url": "https://x.com/7998l201/status/2106643634095624466"
+    },
+    {
+      "id": "MV043",
+      "title": "热舞到翻车",
+      "author": "@7998l201",
+      "category": "男友POV",
+      "tags": [
+        "摄影机运动:POV第一视角",
+        "情绪:亲密",
+        "人物动作:舞蹈"
+      ],
+      "length": "10 s",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/boyfriend-pov/MV043.md",
+      "x_url": "https://x.com/7998l201/status/2106735739107258714"
+    },
+    {
+      "id": "MV044",
+      "title": "夜市灯火·糖葫芦",
+      "author": "@7998l201",
+      "category": "男友POV",
+      "tags": [
+        "摄影机运动:POV第一视角",
+        "情绪:亲密",
+        "光线:夜景"
+      ],
+      "length": "10 s",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/boyfriend-pov/MV044.md",
+      "x_url": "https://x.com/7998l201/status/2106764215289827588"
+    },
+    {
+      "id": "MV045",
+      "title": "江边晚风（第 94 集）",
+      "author": "@7998l201",
+      "category": "男友POV",
+      "tags": [
+        "摄影机运动:POV第一视角",
+        "情绪:亲密"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/boyfriend-pov/MV045.md",
+      "x_url": "https://x.com/7998l201/status/2106801702729089505"
+    },
+    {
+      "id": "MV046",
+      "title": "海边湿透了（第 108 集）",
+      "author": "@7998l201",
+      "category": "男友POV",
+      "tags": [
+        "摄影机运动:POV第一视角",
+        "情绪:亲密",
+        "场景:海边"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/boyfriend-pov/MV046.md",
+      "x_url": "https://x.com/7998l201/status/2106906698481115171"
+    },
+    {
+      "id": "MV047",
+      "title": "梳妆台梳头",
+      "author": "@7998l201",
+      "category": "男友POV",
+      "tags": [
+        "摄影机运动:POV第一视角",
+        "情绪:亲密"
+      ],
+      "length": "10 s",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/boyfriend-pov/MV047.md",
+      "x_url": "https://x.com/7998l201/status/2106925730206761191"
+    },
+    {
+      "id": "MV048",
+      "title": "雪地红裙",
+      "author": "@7998l201",
+      "category": "男友POV",
+      "tags": [
+        "摄影机运动:POV第一视角",
+        "情绪:亲密",
+        "场景:雪景"
+      ],
+      "length": "10 s",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/boyfriend-pov/MV048.md",
+      "x_url": "https://x.com/7998l201/status/2106939471266726122"
+    },
+    {
+      "id": "MV049",
+      "title": "天台落日",
+      "author": "@7998l201",
+      "category": "男友POV",
+      "tags": [
+        "摄影机运动:POV第一视角",
+        "情绪:亲密",
+        "光线:黄昏"
+      ],
+      "length": "10 s",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/boyfriend-pov/MV049.md",
+      "x_url": "https://x.com/7998l201/status/2106978313550102814"
+    },
+    {
+      "id": "MV050",
+      "title": "早晨厨房递吐司",
+      "author": "@noahvisualsx",
+      "category": "男友POV",
+      "tags": [
+        "摄影机运动:POV第一视角",
+        "情绪:亲密",
+        "光线:清晨",
+        "场景:厨房"
+      ],
+      "length": "—",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/boyfriend-pov/MV050.md",
+      "x_url": "https://x.com/noahvisualsx/status/2106950799662489702"
+    },
+    {
+      "id": "MV051",
+      "title": "口红印",
+      "author": "@7998l201",
+      "category": "男友POV",
+      "tags": [
+        "摄影机运动:POV第一视角",
+        "情绪:亲密"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/boyfriend-pov/MV051.md",
+      "x_url": "https://x.com/7998l201/status/2107277645419561412"
+    },
+    {
+      "id": "MV052",
+      "title": "天台晚风",
+      "author": "@7998l201",
+      "category": "男友POV",
+      "tags": [
+        "摄影机运动:POV第一视角",
+        "情绪:亲密"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/boyfriend-pov/MV052.md",
+      "x_url": "https://x.com/7998l201/status/2107296871043744175"
+    },
+    {
+      "id": "MV053",
+      "title": "萤火",
+      "author": "@7998l201",
+      "category": "男友POV",
+      "tags": [
+        "摄影机运动:POV第一视角",
+        "情绪:亲密"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/boyfriend-pov/MV053.md",
+      "x_url": "https://x.com/7998l201/status/2107299500054462539"
+    },
+    {
+      "id": "MV054",
+      "title": "勾魂",
+      "author": "@7998l201",
+      "category": "男友POV",
+      "tags": [
+        "摄影机运动:POV第一视角",
+        "情绪:亲密"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/boyfriend-pov/MV054.md",
+      "x_url": "https://x.com/7998l201/status/2107325807287058803"
+    },
+    {
+      "id": "MV055",
+      "title": "海边回头",
+      "author": "@7998l201",
+      "category": "男友POV",
+      "tags": [
+        "摄影机运动:POV第一视角",
+        "情绪:亲密",
+        "场景:海边",
+        "人物动作:回头"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/boyfriend-pov/MV055.md",
+      "x_url": "https://x.com/7998l201/status/2107341007495037314"
+    },
+    {
+      "id": "MV056",
+      "title": "艺术画像",
+      "author": "@7998l201",
+      "category": "男友POV",
+      "tags": [
+        "摄影机运动:POV第一视角",
+        "情绪:亲密"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/boyfriend-pov/MV056.md",
+      "x_url": "https://x.com/7998l201/status/2107353193579462871"
+    },
+    {
+      "id": "MV057",
+      "title": "囍·新婚之夜",
+      "author": "@7998l201",
+      "category": "男友POV",
+      "tags": [
+        "摄影机运动:POV第一视角",
+        "情绪:亲密",
+        "光线:夜景"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/boyfriend-pov/MV057.md",
+      "x_url": "https://x.com/7998l201/status/2107370561999659063"
+    },
+    {
+      "id": "MV058",
+      "title": "簪花",
+      "author": "@7998l201",
+      "category": "男友POV",
+      "tags": [
+        "摄影机运动:POV第一视角",
+        "情绪:亲密"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/boyfriend-pov/MV058.md",
+      "x_url": "https://x.com/7998l201/status/2107469753006887039"
+    },
+    {
+      "id": "MV059",
+      "title": "约会前涂口红",
+      "author": "@7998l201",
+      "category": "男友POV",
+      "tags": [
+        "摄影机运动:POV第一视角",
+        "情绪:亲密"
+      ],
+      "length": "—",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/boyfriend-pov/MV059.md",
+      "x_url": "https://x.com/7998l201/status/2107696165991116816"
+    },
+    {
+      "id": "MV060",
+      "title": "晚霞阳台",
+      "author": "@7998l201",
+      "category": "男友POV",
+      "tags": [
+        "摄影机运动:POV第一视角",
+        "情绪:亲密",
+        "光线:黄昏",
+        "场景:阳台"
+      ],
+      "length": "—",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/boyfriend-pov/MV060.md",
+      "x_url": "https://x.com/7998l201/status/2107817277811020213"
+    },
+    {
+      "id": "MV061",
+      "title": "跨年倒数",
+      "author": "@7998l201",
+      "category": "男友POV",
+      "tags": [
+        "摄影机运动:POV第一视角",
+        "情绪:亲密"
+      ],
+      "length": "—",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/boyfriend-pov/MV061.md",
+      "x_url": "https://x.com/7998l201/status/2108058117435212122"
+    },
+    {
+      "id": "MV062",
+      "title": "第一场雪",
+      "author": "@7998l201",
+      "category": "男友POV",
+      "tags": [
+        "摄影机运动:POV第一视角",
+        "情绪:亲密",
+        "场景:雪景"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/boyfriend-pov/MV062.md",
+      "x_url": "https://x.com/7998l201/status/2108166833950130381"
+    },
+    {
+      "id": "MV063",
+      "title": "窗边听雨",
+      "author": "@7998l201",
+      "category": "男友POV",
+      "tags": [
+        "摄影机运动:POV第一视角",
+        "情绪:亲密",
+        "场景:雨天"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/boyfriend-pov/MV063.md",
+      "x_url": "https://x.com/7998l201/status/2108423287961534885"
+    },
+    {
+      "id": "MV064",
+      "title": "楼下看星星",
+      "author": "@7998l201",
+      "category": "男友POV",
+      "tags": [
+        "摄影机运动:POV第一视角",
+        "情绪:亲密"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/boyfriend-pov/MV064.md",
+      "x_url": "https://x.com/7998l201/status/2108511091999539314"
+    },
+    {
+      "id": "MV065",
+      "title": "阳台看日落",
+      "author": "@7998l201",
+      "category": "男友POV",
+      "tags": [
+        "摄影机运动:POV第一视角",
+        "情绪:亲密",
+        "光线:黄昏",
+        "场景:阳台"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/boyfriend-pov/MV065.md",
+      "x_url": "https://x.com/7998l201/status/2108785278030925999"
+    },
+    {
+      "id": "MV066",
+      "title": "卧室晨间调侃",
+      "author": "@xiaocao",
+      "category": "男友POV",
+      "tags": [
+        "摄影机运动:POV第一视角",
+        "情绪:亲密",
+        "光线:清晨",
+        "场景:卧室"
+      ],
+      "length": "10 s",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/boyfriend-pov/MV066.md",
+      "x_url": "https://x.com/xiaocao/status/2114612211515879653"
+    },
+    {
+      "id": "MV067",
+      "title": "下班后的地铁女友",
+      "author": "@sinvlo233",
+      "category": "男友POV",
+      "tags": [
+        "摄影机运动:POV第一视角",
+        "情绪:亲密",
+        "场景:地铁"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/boyfriend-pov/MV067.md",
+      "x_url": "https://x.com/sinvlo233/status/2114720512824025542"
+    },
+    {
+      "id": "MV068",
+      "title": "夜晚公寓玄关·真实抓拍",
+      "author": "@chlovelyn",
+      "category": "男友POV",
+      "tags": [
+        "摄影机运动:POV第一视角",
+        "情绪:亲密",
+        "光线:夜景"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/boyfriend-pov/MV068.md",
+      "x_url": "https://x.com/chlovelyn/status/2114828719395320085"
+    },
+    {
+      "id": "MV069",
+      "title": "深夜进门·客厅沙发",
+      "author": "@7998l201",
+      "category": "男友POV",
+      "tags": [
+        "摄影机运动:POV第一视角",
+        "情绪:亲密",
+        "光线:夜景",
+        "场景:客厅"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/boyfriend-pov/MV069.md",
+      "x_url": "https://x.com/7998l201/status/2115716998923456961"
+    },
+    {
+      "id": "MV070",
+      "title": "卧室亲吻镜头（日文）",
+      "author": "@kusaionara0303",
+      "category": "男友POV",
+      "tags": [
+        "摄影机运动:POV第一视角",
+        "情绪:亲密",
+        "场景:卧室"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/boyfriend-pov/MV070.md",
+      "x_url": "https://x.com/kusaionara0303/status/2116840351713649007"
+    },
+    {
+      "id": "MV071",
+      "title": "北京老城周五早晨·家庭录像",
+      "author": "@DangcingAI",
+      "category": "自拍Vlog",
+      "tags": [
+        "摄影机运动:手持自拍",
+        "题材:手机真实感",
+        "光线:清晨"
+      ],
+      "length": "30 s",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/selfie-vlog/MV071.md",
+      "x_url": "https://x.com/DangcingAI/status/2103883325236818177"
+    },
+    {
+      "id": "MV072",
+      "title": "湿发浴室门口",
+      "author": "@goan999999",
+      "category": "自拍Vlog",
+      "tags": [
+        "摄影机运动:手持自拍",
+        "题材:手机真实感"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/selfie-vlog/MV072.md",
+      "x_url": "https://x.com/goan999999/status/2105911238127718457"
+    },
+    {
+      "id": "MV073",
+      "title": "湿发粉裙温馨版",
+      "author": "@7998l201",
+      "category": "自拍Vlog",
+      "tags": [
+        "摄影机运动:手持自拍",
+        "题材:手机真实感"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/selfie-vlog/MV073.md",
+      "x_url": "https://x.com/7998l201/status/2105938619659849995"
+    },
+    {
+      "id": "MV074",
+      "title": "夜晚卧室沙发近景",
+      "author": "@HarriesSteele",
+      "category": "自拍Vlog",
+      "tags": [
+        "摄影机运动:手持自拍",
+        "题材:手机真实感",
+        "光线:夜景",
+        "场景:卧室"
+      ],
+      "length": "—",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/selfie-vlog/MV074.md",
+      "x_url": "https://x.com/HarriesSteele/status/2105950707300048974"
+    },
+    {
+      "id": "MV075",
+      "title": "手机自拍通用模板",
+      "author": "@NeonScribe07",
+      "category": "自拍Vlog",
+      "tags": [
+        "摄影机运动:手持自拍",
+        "题材:手机真实感",
+        "摄影机运动:自拍"
+      ],
+      "length": "—",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/selfie-vlog/MV075.md",
+      "x_url": "https://x.com/NeonScribe07/status/2106018068619292924"
+    },
+    {
+      "id": "MV076",
+      "title": "客厅地毯·害羞捂脸",
+      "author": "@7998l201",
+      "category": "自拍Vlog",
+      "tags": [
+        "摄影机运动:手持自拍",
+        "题材:手机真实感",
+        "场景:客厅",
+        "情绪:害羞"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/selfie-vlog/MV076.md",
+      "x_url": "https://x.com/7998l201/status/2106033360782885302"
+    },
+    {
+      "id": "MV077",
+      "title": "湿发粉裙温馨版（改写）",
+      "author": "@Tao_Builds",
+      "category": "自拍Vlog",
+      "tags": [
+        "摄影机运动:手持自拍",
+        "题材:手机真实感"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/selfie-vlog/MV077.md",
+      "x_url": "https://x.com/Tao_Builds/status/2106328218617946220"
+    },
+    {
+      "id": "MV078",
+      "title": "白墙穿搭自拍 vlog",
+      "author": "@SpringHaoAI",
+      "category": "自拍Vlog",
+      "tags": [
+        "摄影机运动:手持自拍",
+        "题材:手机真实感",
+        "摄影机运动:自拍"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/selfie-vlog/MV078.md",
+      "x_url": "https://x.com/SpringHaoAI/status/2107206368604344818"
+    },
+    {
+      "id": "MV079",
+      "title": "白墙前置自拍·怼脸两段",
+      "author": "@BlockInsight214",
+      "category": "自拍Vlog",
+      "tags": [
+        "摄影机运动:手持自拍",
+        "题材:手机真实感",
+        "摄影机运动:自拍"
+      ],
+      "length": "20 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/selfie-vlog/MV079.md",
+      "x_url": "https://x.com/BlockInsight214/status/2107255023541616804"
+    },
+    {
+      "id": "MV080",
+      "title": "开门迎接·手持自拍",
+      "author": "@JasonLiuLabs",
+      "category": "自拍Vlog",
+      "tags": [
+        "摄影机运动:手持自拍",
+        "题材:手机真实感",
+        "摄影机运动:自拍"
+      ],
+      "length": "10 s",
+      "aspect": "3:4",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/selfie-vlog/MV080.md",
+      "x_url": "https://x.com/JasonLiuLabs/status/2107858197264359871"
+    },
+    {
+      "id": "MV081",
+      "title": "粉色少女卧室·说话卖萌",
+      "author": "@beizhi606",
+      "category": "自拍Vlog",
+      "tags": [
+        "摄影机运动:手持自拍",
+        "题材:手机真实感",
+        "场景:卧室"
+      ],
+      "length": "10 s",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/selfie-vlog/MV081.md",
+      "x_url": "https://x.com/beizhi606/status/2113329938350973222"
+    },
+    {
+      "id": "MV082",
+      "title": "推门进来·栗棕盘发",
+      "author": "@0x95279527",
+      "category": "自拍Vlog",
+      "tags": [
+        "摄影机运动:手持自拍",
+        "题材:手机真实感"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/selfie-vlog/MV082.md",
+      "x_url": "https://x.com/0x95279527/status/2113529267103637920"
+    },
+    {
+      "id": "MV083",
+      "title": "日本女孩前置自拍（英文）",
+      "author": "@hai_vara",
+      "category": "自拍Vlog",
+      "tags": [
+        "摄影机运动:手持自拍",
+        "题材:手机真实感",
+        "摄影机运动:自拍"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/selfie-vlog/MV083.md",
+      "x_url": "https://x.com/hai_vara/status/2113847654602191191"
+    },
+    {
+      "id": "MV084",
+      "title": "参考图女孩·多场景（日文）",
+      "author": "@REXTokyo2",
+      "category": "自拍Vlog",
+      "tags": [
+        "摄影机运动:手持自拍",
+        "题材:手机真实感",
+        "题材:参考图驱动"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/selfie-vlog/MV084.md",
+      "x_url": "https://x.com/REXTokyo2/status/2114632321282515052"
+    },
+    {
+      "id": "MV085",
+      "title": "列车车厢·眼镜女孩（图生视频）",
+      "author": "@BaiSu_M",
+      "category": "自拍Vlog",
+      "tags": [
+        "摄影机运动:手持自拍",
+        "题材:手机真实感"
+      ],
+      "length": "10 s",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/selfie-vlog/MV085.md",
+      "x_url": "https://x.com/BaiSu_M/status/2115364993751466449"
+    },
+    {
+      "id": "MV086",
+      "title": "图生视频·转头微笑（日文）",
+      "author": "@gagarot200",
+      "category": "自拍Vlog",
+      "tags": [
+        "摄影机运动:手持自拍",
+        "题材:手机真实感",
+        "情绪:微笑"
+      ],
+      "length": "—",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/selfie-vlog/MV086.md",
+      "x_url": "https://x.com/gagarot200/status/2115339029348495858"
+    },
+    {
+      "id": "MV087",
+      "title": "微醺女孩·出租车后座（一）",
+      "author": "@real404world",
+      "category": "自拍Vlog",
+      "tags": [
+        "摄影机运动:手持自拍",
+        "题材:手机真实感"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/selfie-vlog/MV087.md",
+      "x_url": "https://x.com/real404world/status/2115766888462766145"
+    },
+    {
+      "id": "MV088",
+      "title": "每天定时发自拍视频（日文）",
+      "author": "@Sadal_Quari",
+      "category": "自拍Vlog",
+      "tags": [
+        "摄影机运动:手持自拍",
+        "题材:手机真实感",
+        "摄影机运动:自拍"
+      ],
+      "length": "—",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/selfie-vlog/MV088.md",
+      "x_url": "https://x.com/Sadal_Quari/status/2115774897775346041"
+    },
+    {
+      "id": "MV089",
+      "title": "微醺女孩·出租车自拍（二）",
+      "author": "@real404world",
+      "category": "自拍Vlog",
+      "tags": [
+        "摄影机运动:手持自拍",
+        "题材:手机真实感",
+        "摄影机运动:自拍"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/selfie-vlog/MV089.md",
+      "x_url": "https://x.com/real404world/status/2115808054176559379"
+    },
+    {
+      "id": "MV090",
+      "title": "10 秒自拍四段模板（日文）",
+      "author": "@rlu1598451",
+      "category": "自拍Vlog",
+      "tags": [
+        "摄影机运动:手持自拍",
+        "题材:手机真实感",
+        "摄影机运动:自拍"
+      ],
+      "length": "3 s",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/selfie-vlog/MV090.md",
+      "x_url": "https://x.com/rlu1598451/status/2115955266516836377"
+    },
+    {
+      "id": "MV091",
+      "title": "面包房外·冰咖啡俏皮眨眼",
+      "author": "@DeepBlueX0",
+      "category": "自拍Vlog",
+      "tags": [
+        "摄影机运动:手持自拍",
+        "题材:手机真实感",
+        "场景:咖啡馆"
+      ],
+      "length": "—",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/selfie-vlog/MV091.md",
+      "x_url": "https://x.com/DeepBlueX0/status/2116013694840983796"
+    },
+    {
+      "id": "MV092",
+      "title": "白墙前置自拍·怼脸卡点",
+      "author": "@Crypto_146827",
+      "category": "自拍Vlog",
+      "tags": [
+        "摄影机运动:手持自拍",
+        "题材:手机真实感",
+        "摄影机运动:自拍",
+        "转场:卡点"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/selfie-vlog/MV092.md",
+      "x_url": "https://x.com/Crypto_146827/status/2116590227921998196"
+    },
+    {
+      "id": "MV093",
+      "title": "失败自拍感·逆向提示词",
+      "author": "@leaf_sanren",
+      "category": "自拍Vlog",
+      "tags": [
+        "摄影机运动:手持自拍",
+        "题材:手机真实感",
+        "摄影机运动:自拍"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/selfie-vlog/MV093.md",
+      "x_url": "https://x.com/leaf_sanren/status/2116479544127300077"
+    },
+    {
+      "id": "MV094",
+      "title": "前置自拍 vlog 一镜到底",
+      "author": "@superlewis88",
+      "category": "自拍Vlog",
+      "tags": [
+        "摄影机运动:手持自拍",
+        "题材:手机真实感",
+        "摄影机运动:自拍",
+        "摄影机运动:一镜到底"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/selfie-vlog/MV094.md",
+      "x_url": "https://x.com/superlewis88/status/2116755225310793808"
+    },
+    {
+      "id": "MV095",
+      "title": "杭州春日老街·DV 质感",
+      "author": "@lucky46017",
+      "category": "自拍Vlog",
+      "tags": [
+        "摄影机运动:手持自拍",
+        "题材:手机真实感"
+      ],
+      "length": "10 s",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/selfie-vlog/MV095.md",
+      "x_url": "https://x.com/lucky46017/status/2117386563793617155"
+    },
+    {
+      "id": "MV096",
+      "title": "Vesper Vlog·多伦多秋日咖啡馆",
+      "author": "@HuanAIart",
+      "category": "自拍Vlog",
+      "tags": [
+        "摄影机运动:手持自拍",
+        "题材:手机真实感",
+        "场景:咖啡馆"
+      ],
+      "length": "20 s",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/selfie-vlog/MV096.md",
+      "x_url": "https://x.com/HuanAIart/status/2117473374192468306"
+    },
+    {
+      "id": "MV097",
+      "title": "Vesper Vlog 002·多伦多唐人街",
+      "author": "@HuanAIart",
+      "category": "自拍Vlog",
+      "tags": [
+        "摄影机运动:手持自拍",
+        "题材:手机真实感"
+      ],
+      "length": "30 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/selfie-vlog/MV097.md",
+      "x_url": "https://x.com/HuanAIart/status/2117476520453115915"
+    },
+    {
+      "id": "MV098",
+      "title": "唐长安 vlog 20 秒",
+      "author": "@HuanAIart",
+      "category": "自拍Vlog",
+      "tags": [
+        "摄影机运动:手持自拍",
+        "题材:手机真实感"
+      ],
+      "length": "20 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/selfie-vlog/MV098.md",
+      "x_url": "https://x.com/HuanAIart/status/2117788326966997151"
+    },
+    {
+      "id": "MV099",
+      "title": "白墙前卡点手势舞（真人实拍）",
+      "author": "@li9292",
+      "category": "舞蹈",
+      "tags": [
+        "人物动作:舞蹈",
+        "转场:卡点"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/dance/MV099.md",
+      "x_url": "https://x.com/li9292/status/2105706754474639671"
+    },
+    {
+      "id": "MV100",
+      "title": "珊瑚橙模特·影棚舞蹈",
+      "author": "@7998l201",
+      "category": "舞蹈",
+      "tags": [
+        "人物动作:舞蹈",
+        "转场:卡点"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/dance/MV100.md",
+      "x_url": "https://x.com/7998l201/status/2106227858750558701"
+    },
+    {
+      "id": "MV101",
+      "title": "古风纱裙·复刻参考舞",
+      "author": "@7998l201",
+      "category": "舞蹈",
+      "tags": [
+        "人物动作:舞蹈",
+        "转场:卡点",
+        "题材:古风",
+        "题材:参考图驱动"
+      ],
+      "length": "9 s",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/dance/MV101.md",
+      "x_url": "https://x.com/7998l201/status/2106730824448217177"
+    },
+    {
+      "id": "MV102",
+      "title": "虚拟爱豆舞台直拍",
+      "author": "@mnmn94253156337",
+      "category": "舞蹈",
+      "tags": [
+        "人物动作:舞蹈",
+        "转场:卡点"
+      ],
+      "length": "—",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/dance/MV102.md",
+      "x_url": "https://x.com/mnmn94253156337/status/2108108576275480897"
+    },
+    {
+      "id": "MV103",
+      "title": "衣帽间扭胯舞",
+      "author": "@beizhi606",
+      "category": "舞蹈",
+      "tags": [
+        "人物动作:舞蹈",
+        "转场:卡点"
+      ],
+      "length": "10 s",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/dance/MV103.md",
+      "x_url": "https://x.com/beizhi606/status/2113450998194934049"
+    },
+    {
+      "id": "MV104",
+      "title": "旗袍捣年糕舞",
+      "author": "@sandmrk",
+      "category": "舞蹈",
+      "tags": [
+        "人物动作:舞蹈",
+        "转场:卡点",
+        "题材:旗袍"
+      ],
+      "length": "12 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/dance/MV104.md",
+      "x_url": "https://x.com/sandmrk/status/2115577558091833534"
+    },
+    {
+      "id": "MV105",
+      "title": "中式内景旗袍慢摇",
+      "author": "@sandmrk",
+      "category": "舞蹈",
+      "tags": [
+        "人物动作:舞蹈",
+        "转场:卡点",
+        "题材:旗袍"
+      ],
+      "length": "8 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/dance/MV105.md",
+      "x_url": "https://x.com/sandmrk/status/2115666949975814639"
+    },
+    {
+      "id": "MV106",
+      "title": "敦煌飞天群舞（两段）",
+      "author": "@sinvlo233",
+      "category": "舞蹈",
+      "tags": [
+        "人物动作:舞蹈",
+        "转场:卡点"
+      ],
+      "length": "20 s",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/dance/MV106.md",
+      "x_url": "https://x.com/sinvlo233/status/2115688986886996394"
+    },
+    {
+      "id": "MV107",
+      "title": "金殿猫爪三连舞",
+      "author": "@sandmrk",
+      "category": "舞蹈",
+      "tags": [
+        "人物动作:舞蹈",
+        "转场:卡点",
+        "场景:宠物猫"
+      ],
+      "length": "11 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/dance/MV107.md",
+      "x_url": "https://x.com/sandmrk/status/2115834982996525446"
+    },
+    {
+      "id": "MV108",
+      "title": "浅色墙前慢手势舞",
+      "author": "@sandmrk",
+      "category": "舞蹈",
+      "tags": [
+        "人物动作:舞蹈",
+        "转场:卡点"
+      ],
+      "length": "9 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/dance/MV108.md",
+      "x_url": "https://x.com/sandmrk/status/2115934345320145227"
+    },
+    {
+      "id": "MV109",
+      "title": "卧室转圈裙摆舞",
+      "author": "@sinvlo233",
+      "category": "舞蹈",
+      "tags": [
+        "人物动作:舞蹈",
+        "转场:卡点",
+        "场景:卧室"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/dance/MV109.md",
+      "x_url": "https://x.com/sinvlo233/status/2115986332791324836"
+    },
+    {
+      "id": "MV110",
+      "title": "白色影棚·手扶后脑慢摇",
+      "author": "@sandmrk",
+      "category": "舞蹈",
+      "tags": [
+        "人物动作:舞蹈",
+        "转场:卡点"
+      ],
+      "length": "3 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/dance/MV110.md",
+      "x_url": "https://x.com/sandmrk/status/2116038076002861245"
+    },
+    {
+      "id": "MV111",
+      "title": "指尖点拍舞（126 BPM）",
+      "author": "@sandmrk",
+      "category": "舞蹈",
+      "tags": [
+        "人物动作:舞蹈",
+        "转场:卡点"
+      ],
+      "length": "7.5 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/dance/MV111.md",
+      "x_url": "https://x.com/sandmrk/status/2116104185481674891"
+    },
+    {
+      "id": "MV112",
+      "title": "试衣间慢舞",
+      "author": "@sinvlo233",
+      "category": "舞蹈",
+      "tags": [
+        "人物动作:舞蹈",
+        "转场:卡点"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/dance/MV112.md",
+      "x_url": "https://x.com/sinvlo233/status/2116575902649966793"
+    },
+    {
+      "id": "MV113",
+      "title": "车展活动现场时尚人像",
+      "author": "@leaf_sanren",
+      "category": "时尚人像",
+      "tags": [
+        "人物动作:姿态展示",
+        "题材:时尚"
+      ],
+      "length": "15 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/fashion-portrait/MV113.md",
+      "x_url": "https://x.com/leaf_sanren/status/2105645639703183753"
+    },
+    {
+      "id": "MV114",
+      "title": "时尚人像短片 15 秒（两段拼接）",
+      "author": "@7998l201",
+      "category": "时尚人像",
+      "tags": [
+        "人物动作:姿态展示",
+        "题材:时尚",
+        "转场:拼接"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/fashion-portrait/MV114.md",
+      "x_url": "https://x.com/7998l201/status/2105851302773497873"
+    },
+    {
+      "id": "MV115",
+      "title": "珊瑚橙模特·影棚人像",
+      "author": "@7998l201",
+      "category": "时尚人像",
+      "tags": [
+        "人物动作:姿态展示",
+        "题材:时尚"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/fashion-portrait/MV115.md",
+      "x_url": "https://x.com/7998l201/status/2106020052424351846"
+    },
+    {
+      "id": "MV116",
+      "title": "时尚人像短片·真实肤质",
+      "author": "@fuji_ai_",
+      "category": "时尚人像",
+      "tags": [
+        "人物动作:姿态展示",
+        "题材:时尚"
+      ],
+      "length": "15 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/fashion-portrait/MV116.md",
+      "x_url": "https://x.com/fuji_ai_/status/2107078481691783425"
+    },
+    {
+      "id": "MV117",
+      "title": "日本街头清晨人像",
+      "author": "@Pengchenop",
+      "category": "时尚人像",
+      "tags": [
+        "人物动作:姿态展示",
+        "题材:时尚",
+        "光线:清晨",
+        "场景:街道"
+      ],
+      "length": "—",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/fashion-portrait/MV117.md",
+      "x_url": "https://x.com/Pengchenop/status/2109467886905671897"
+    },
+    {
+      "id": "MV118",
+      "title": "极近面部特写·电影肖像",
+      "author": "@fly_in_X",
+      "category": "时尚人像",
+      "tags": [
+        "人物动作:姿态展示",
+        "题材:时尚",
+        "摄影机运动:特写"
+      ],
+      "length": "15 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/fashion-portrait/MV118.md",
+      "x_url": "https://x.com/fly_in_X/status/2111278110541058258"
+    },
+    {
+      "id": "MV119",
+      "title": "日本小镇天桥·甜笑人像",
+      "author": "@fly_in_X",
+      "category": "时尚人像",
+      "tags": [
+        "人物动作:姿态展示",
+        "题材:时尚"
+      ],
+      "length": "6 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/fashion-portrait/MV119.md",
+      "x_url": "https://x.com/fly_in_X/status/2111468463462220056"
+    },
+    {
+      "id": "MV120",
+      "title": "渡轮上的米色风衣女孩",
+      "author": "@supereasyit",
+      "category": "时尚人像",
+      "tags": [
+        "人物动作:姿态展示",
+        "题材:时尚"
+      ],
+      "length": "10 s",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/fashion-portrait/MV120.md",
+      "x_url": "https://x.com/supereasyit/status/2115445302132175099"
+    },
+    {
+      "id": "MV121",
+      "title": "银发旗袍魔女·姿态展示",
+      "author": "@sandmrk",
+      "category": "时尚人像",
+      "tags": [
+        "人物动作:姿态展示",
+        "题材:时尚",
+        "题材:旗袍"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/fashion-portrait/MV121.md",
+      "x_url": "https://x.com/sandmrk/status/2115469192854147255"
+    },
+    {
+      "id": "MV122",
+      "title": "苗族少女·蓝蝶落鼻尖",
+      "author": "@sandmrk",
+      "category": "时尚人像",
+      "tags": [
+        "人物动作:姿态展示",
+        "题材:时尚"
+      ],
+      "length": "11 s",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/fashion-portrait/MV122.md",
+      "x_url": "https://x.com/sandmrk/status/2116024468053356887"
+    },
+    {
+      "id": "MV123",
+      "title": "夜街手势人像",
+      "author": "@hellsing00fl",
+      "category": "时尚人像",
+      "tags": [
+        "人物动作:姿态展示",
+        "题材:时尚",
+        "光线:夜景"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/fashion-portrait/MV123.md",
+      "x_url": "https://x.com/hellsing00fl/status/2117456100362686619"
+    },
+    {
+      "id": "MV124",
+      "title": "夜街人像·贴近抓拍",
+      "author": "@hellsing00fl",
+      "category": "时尚人像",
+      "tags": [
+        "人物动作:姿态展示",
+        "题材:时尚",
+        "光线:夜景"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/fashion-portrait/MV124.md",
+      "x_url": "https://x.com/hellsing00fl/status/2117457287765950784"
+    },
+    {
+      "id": "MV125",
+      "title": "时尚造型图册 MV 15 秒",
+      "author": "@li9292",
+      "category": "转场变装",
+      "tags": [
+        "转场:变装",
+        "转场:硬切"
+      ],
+      "length": "15 s",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/transitions/MV125.md",
+      "x_url": "https://x.com/li9292/status/2105727318291341602"
+    },
+    {
+      "id": "MV126",
+      "title": "甩头变装·海边红裙",
+      "author": "@7998l201",
+      "category": "转场变装",
+      "tags": [
+        "转场:变装",
+        "转场:硬切",
+        "场景:海边"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/transitions/MV126.md",
+      "x_url": "https://x.com/7998l201/status/2105998485891977578"
+    },
+    {
+      "id": "MV127",
+      "title": "手机变装转场（隐藏硬切）",
+      "author": "@hellsing00fl",
+      "category": "转场变装",
+      "tags": [
+        "转场:变装",
+        "转场:硬切"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/transitions/MV127.md",
+      "x_url": "https://x.com/hellsing00fl/status/2117459617051713837"
+    },
+    {
+      "id": "MV128",
+      "title": "楼梯间硬切两镜",
+      "author": "@hellsing00fl",
+      "category": "转场变装",
+      "tags": [
+        "转场:变装",
+        "转场:硬切"
+      ],
+      "length": "10 s",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/transitions/MV128.md",
+      "x_url": "https://x.com/hellsing00fl/status/2117461986841915504"
+    },
+    {
+      "id": "MV129",
+      "title": "商店街衣装切换（日文）",
+      "author": "@TarouKim10504",
+      "category": "转场变装",
+      "tags": [
+        "转场:变装",
+        "转场:硬切"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/transitions/MV129.md",
+      "x_url": "https://x.com/TarouKim10504/status/2117752544546222510"
+    },
+    {
+      "id": "MV130",
+      "title": "竹林石台·白衣剑舞",
+      "author": "@RealHanyaHu",
+      "category": "古风历史",
+      "tags": [
+        "题材:古风",
+        "场景:历史",
+        "人物动作:舞蹈",
+        "人物动作:舞剑"
+      ],
+      "length": "—",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/period-historical/MV130.md",
+      "x_url": "https://x.com/RealHanyaHu/status/2100835401552597309"
+    },
+    {
+      "id": "MV131",
+      "title": "咸阳城东楼·水墨诗词 5 段",
+      "author": "@7998l201",
+      "category": "古风历史",
+      "tags": [
+        "题材:古风",
+        "场景:历史"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/period-historical/MV131.md",
+      "x_url": "https://x.com/7998l201/status/2105634195863457928"
+    },
+    {
+      "id": "MV132",
+      "title": "将进酒·唐朝宴会 45 秒",
+      "author": "@PixelAigc",
+      "category": "古风历史",
+      "tags": [
+        "题材:古风",
+        "场景:历史"
+      ],
+      "length": "45 s",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/period-historical/MV132.md",
+      "x_url": "https://x.com/PixelAigc/status/2106621355865133102"
+    },
+    {
+      "id": "MV133",
+      "title": "仙侠双姝·海底龙宫到云端天宫",
+      "author": "@7998l201",
+      "category": "古风历史",
+      "tags": [
+        "题材:古风",
+        "场景:历史",
+        "题材:仙侠"
+      ],
+      "length": "10 s",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/period-historical/MV133.md",
+      "x_url": "https://x.com/7998l201/status/2106664982566031774"
+    },
+    {
+      "id": "MV134",
+      "title": "仙侠双姝·悬崖飞檐",
+      "author": "@7998l201",
+      "category": "古风历史",
+      "tags": [
+        "题材:古风",
+        "场景:历史",
+        "题材:仙侠"
+      ],
+      "length": "10 s",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/period-historical/MV134.md",
+      "x_url": "https://x.com/7998l201/status/2106680907532997015"
+    },
+    {
+      "id": "MV135",
+      "title": "仙侠双姝·金色云海",
+      "author": "@7998l201",
+      "category": "古风历史",
+      "tags": [
+        "题材:古风",
+        "场景:历史",
+        "题材:仙侠"
+      ],
+      "length": "10 s",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/period-historical/MV135.md",
+      "x_url": "https://x.com/7998l201/status/2106721239498903809"
+    },
+    {
+      "id": "MV136",
+      "title": "仙侠双姝·雪山冰裂缝",
+      "author": "@7998l201",
+      "category": "古风历史",
+      "tags": [
+        "题材:古风",
+        "场景:历史",
+        "场景:雪景",
+        "题材:仙侠"
+      ],
+      "length": "10 s",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/period-historical/MV136.md",
+      "x_url": "https://x.com/7998l201/status/2106751168370377150"
+    },
+    {
+      "id": "MV137",
+      "title": "仙侠双姝·竹海水乡",
+      "author": "@7998l201",
+      "category": "古风历史",
+      "tags": [
+        "题材:古风",
+        "场景:历史",
+        "题材:仙侠"
+      ],
+      "length": "10 s",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/period-historical/MV137.md",
+      "x_url": "https://x.com/7998l201/status/2106751531328635125"
+    },
+    {
+      "id": "MV138",
+      "title": "仙侠双姝·上元灯会",
+      "author": "@7998l201",
+      "category": "古风历史",
+      "tags": [
+        "题材:古风",
+        "场景:历史",
+        "题材:仙侠"
+      ],
+      "length": "10 s",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/period-historical/MV138.md",
+      "x_url": "https://x.com/7998l201/status/2106921140065345662"
+    },
+    {
+      "id": "MV139",
+      "title": "仙侠双姝·月夜桂花林",
+      "author": "@7998l201",
+      "category": "古风历史",
+      "tags": [
+        "题材:古风",
+        "场景:历史",
+        "光线:夜景",
+        "题材:仙侠"
+      ],
+      "length": "10 s",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/period-historical/MV139.md",
+      "x_url": "https://x.com/7998l201/status/2107035456772903259"
+    },
+    {
+      "id": "MV140",
+      "title": "古风甜宠·夏夜灯下",
+      "author": "@7998l201",
+      "category": "古风历史",
+      "tags": [
+        "题材:古风",
+        "场景:历史",
+        "光线:夜景",
+        "情绪:甜宠"
+      ],
+      "length": "10 s",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/period-historical/MV140.md",
+      "x_url": "https://x.com/7998l201/status/2107090279086076220"
+    },
+    {
+      "id": "MV141",
+      "title": "古风甜宠·秋千（续集 3）",
+      "author": "@7998l201",
+      "category": "古风历史",
+      "tags": [
+        "题材:古风",
+        "场景:历史",
+        "情绪:甜宠"
+      ],
+      "length": "10 s",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/period-historical/MV141.md",
+      "x_url": "https://x.com/7998l201/status/2107093715059700140"
+    },
+    {
+      "id": "MV142",
+      "title": "古风甜宠·吃醋（续集 4）",
+      "author": "@7998l201",
+      "category": "古风历史",
+      "tags": [
+        "题材:古风",
+        "场景:历史",
+        "情绪:甜宠"
+      ],
+      "length": "10 s",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/period-historical/MV142.md",
+      "x_url": "https://x.com/7998l201/status/2107145726254059734"
+    },
+    {
+      "id": "MV143",
+      "title": "古风甜宠·量衣（续集 5）",
+      "author": "@7998l201",
+      "category": "古风历史",
+      "tags": [
+        "题材:古风",
+        "场景:历史",
+        "情绪:甜宠"
+      ],
+      "length": "10 s",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/period-historical/MV143.md",
+      "x_url": "https://x.com/7998l201/status/2107146150990250152"
+    },
+    {
+      "id": "MV144",
+      "title": "古风甜宠·偷亲（续集 6）",
+      "author": "@7998l201",
+      "category": "古风历史",
+      "tags": [
+        "题材:古风",
+        "场景:历史",
+        "情绪:甜宠"
+      ],
+      "length": "10 s",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/period-historical/MV144.md",
+      "x_url": "https://x.com/7998l201/status/2107155598399980003"
+    },
+    {
+      "id": "MV145",
+      "title": "古风甜宠·水袖（续集 7）",
+      "author": "@7998l201",
+      "category": "古风历史",
+      "tags": [
+        "题材:古风",
+        "场景:历史",
+        "情绪:甜宠"
+      ],
+      "length": "10 s",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/period-historical/MV145.md",
+      "x_url": "https://x.com/7998l201/status/2107156702651121731"
+    },
+    {
+      "id": "MV146",
+      "title": "清明上河图动态活化 43 秒",
+      "author": "@duange6099",
+      "category": "古风历史",
+      "tags": [
+        "题材:古风",
+        "场景:历史"
+      ],
+      "length": "43 s",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/period-historical/MV146.md",
+      "x_url": "https://x.com/duange6099/status/2108368549307994513"
+    },
+    {
+      "id": "MV147",
+      "title": "古装片一镜到底·35mm",
+      "author": "@PixelAigc",
+      "category": "古风历史",
+      "tags": [
+        "题材:古风",
+        "场景:历史",
+        "摄影机运动:一镜到底"
+      ],
+      "length": "10 s",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/period-historical/MV147.md",
+      "x_url": "https://x.com/PixelAigc/status/2109161374689726818"
+    },
+    {
+      "id": "MV148",
+      "title": "穿越成皇后的第三天",
+      "author": "@sandmrk",
+      "category": "古风历史",
+      "tags": [
+        "题材:古风",
+        "场景:历史"
+      ],
+      "length": "55 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/period-historical/MV148.md",
+      "x_url": "https://x.com/sandmrk/status/2116061912442261546"
+    },
+    {
+      "id": "MV149",
+      "title": "北宋汴梁夜市 POV",
+      "author": "@zhu185178",
+      "category": "古风历史",
+      "tags": [
+        "题材:古风",
+        "场景:历史",
+        "光线:夜景",
+        "摄影机运动:POV第一视角"
+      ],
+      "length": "1 min",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/period-historical/MV149.md",
+      "x_url": "https://x.com/zhu185178/status/2117098199752290657"
+    },
+    {
+      "id": "MV150",
+      "title": "皇帝第一视角",
+      "author": "@sandmrk",
+      "category": "古风历史",
+      "tags": [
+        "题材:古风",
+        "场景:历史",
+        "摄影机运动:POV第一视角"
+      ],
+      "length": "49.6 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/period-historical/MV150.md",
+      "x_url": "https://x.com/sandmrk/status/2117243590661562547"
+    },
+    {
+      "id": "MV151",
+      "title": "古装剑客与紫裙女子·11 镜",
+      "author": "@ddny09",
+      "category": "古风历史",
+      "tags": [
+        "题材:古风",
+        "场景:历史",
+        "人物动作:舞剑"
+      ],
+      "length": "—",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/period-historical/MV151.md",
+      "x_url": "https://x.com/ddny09/status/2117420842443587846"
+    },
+    {
+      "id": "MV205",
+      "title": "竹海古装双姝高速穿行",
+      "author": "@7998l201",
+      "category": "古风历史",
+      "tags": [
+        "题材:古风",
+        "场景:历史"
+      ],
+      "length": "10 s",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/period-historical/MV205.md",
+      "x_url": "https://x.com/7998l201/status/2106699139908276470"
+    },
+    {
+      "id": "MV152",
+      "title": "梵高星月夜油画动态",
+      "author": "@voidJan",
+      "category": "奇幻动画CG",
+      "tags": [
+        "题材:奇幻",
+        "场景:CG",
+        "光线:夜景"
+      ],
+      "length": "—",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/fantasy-animation/MV152.md",
+      "x_url": "https://x.com/voidJan/status/2108198418728595864"
+    },
+    {
+      "id": "MV153",
+      "title": "海边坡道骑车·日常系动漫",
+      "author": "@Polaksky",
+      "category": "奇幻动画CG",
+      "tags": [
+        "题材:奇幻",
+        "场景:CG",
+        "场景:海边",
+        "人物动作:骑行"
+      ],
+      "length": "—",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/fantasy-animation/MV153.md",
+      "x_url": "https://x.com/Polaksky/status/2112540091663155515"
+    },
+    {
+      "id": "MV154",
+      "title": "云端白衣蒙眼仙子",
+      "author": "@BaiSu_M",
+      "category": "奇幻动画CG",
+      "tags": [
+        "题材:奇幻",
+        "场景:CG"
+      ],
+      "length": "10 s",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/fantasy-animation/MV154.md",
+      "x_url": "https://x.com/BaiSu_M/status/2115631959200223364"
+    },
+    {
+      "id": "MV155",
+      "title": "王城焚夜·白银女王",
+      "author": "@sandmrk",
+      "category": "奇幻动画CG",
+      "tags": [
+        "题材:奇幻",
+        "场景:CG",
+        "光线:夜景"
+      ],
+      "length": "34.6 s",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/fantasy-animation/MV155.md",
+      "x_url": "https://x.com/sandmrk/status/2115640170146071035"
+    },
+    {
+      "id": "MV156",
+      "title": "火焰仪式·银甲红瞳",
+      "author": "@sandmrk",
+      "category": "奇幻动画CG",
+      "tags": [
+        "题材:奇幻",
+        "场景:CG"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/fantasy-animation/MV156.md",
+      "x_url": "https://x.com/sandmrk/status/2115707898592694428"
+    },
+    {
+      "id": "MV157",
+      "title": "翡翠洞窟·发光锦鲤泉",
+      "author": "@hanagekkou",
+      "category": "奇幻动画CG",
+      "tags": [
+        "题材:奇幻",
+        "场景:CG"
+      ],
+      "length": "10 s",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/fantasy-animation/MV157.md",
+      "x_url": "https://x.com/hanagekkou/status/2115708607497138599"
+    },
+    {
+      "id": "MV158",
+      "title": "橘猫 3D 喜剧短片模板",
+      "author": "@0xAIxiaobei",
+      "category": "奇幻动画CG",
+      "tags": [
+        "题材:奇幻",
+        "场景:CG",
+        "场景:宠物猫"
+      ],
+      "length": "15 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/fantasy-animation/MV158.md",
+      "x_url": "https://x.com/0xAIxiaobei/status/2115667657924149557"
+    },
+    {
+      "id": "MV159",
+      "title": "Q 版三姐妹说早安",
+      "author": "@sinvlo233",
+      "category": "奇幻动画CG",
+      "tags": [
+        "题材:奇幻",
+        "场景:CG"
+      ],
+      "length": "5 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/fantasy-animation/MV159.md",
+      "x_url": "https://x.com/sinvlo233/status/2115984127371485530"
+    },
+    {
+      "id": "MV160",
+      "title": "麻薯与海苔·故事板分镜",
+      "author": "@Leviwoyun",
+      "category": "奇幻动画CG",
+      "tags": [
+        "题材:奇幻",
+        "场景:CG"
+      ],
+      "length": "30 s",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/fantasy-animation/MV160.md",
+      "x_url": "https://x.com/Leviwoyun/status/2116023791130386583"
+    },
+    {
+      "id": "MV161",
+      "title": "涂鸦小人闯建筑实景",
+      "author": "@sandmrk",
+      "category": "奇幻动画CG",
+      "tags": [
+        "题材:奇幻",
+        "场景:CG"
+      ],
+      "length": "15 s",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/fantasy-animation/MV161.md",
+      "x_url": "https://x.com/sandmrk/status/2116053439432237520"
+    },
+    {
+      "id": "MV162",
+      "title": "水墨剑客·墨随剑舞",
+      "author": "@sandmrk",
+      "category": "奇幻动画CG",
+      "tags": [
+        "题材:奇幻",
+        "场景:CG",
+        "人物动作:舞蹈",
+        "人物动作:舞剑"
+      ],
+      "length": "28 s",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/fantasy-animation/MV162.md",
+      "x_url": "https://x.com/sandmrk/status/2116789171067174999"
+    },
+    {
+      "id": "MV163",
+      "title": "骑行穿越画中风景",
+      "author": "@sandmrk",
+      "category": "奇幻动画CG",
+      "tags": [
+        "题材:奇幻",
+        "场景:CG",
+        "人物动作:骑行"
+      ],
+      "length": "7 s",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/fantasy-animation/MV163.md",
+      "x_url": "https://x.com/sandmrk/status/2116800255849288069"
+    },
+    {
+      "id": "MV164",
+      "title": "冰龙驯龙师",
+      "author": "@sandmrk",
+      "category": "奇幻动画CG",
+      "tags": [
+        "题材:奇幻",
+        "场景:CG"
+      ],
+      "length": "26.4 s",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/fantasy-animation/MV164.md",
+      "x_url": "https://x.com/sandmrk/status/2116859571301941453"
+    },
+    {
+      "id": "MV165",
+      "title": "两个 Q 版小女孩",
+      "author": "@sandmrk",
+      "category": "奇幻动画CG",
+      "tags": [
+        "题材:奇幻",
+        "场景:CG"
+      ],
+      "length": "15.1 s",
+      "aspect": "3:4",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/fantasy-animation/MV165.md",
+      "x_url": "https://x.com/sandmrk/status/2117547331583410186"
+    },
+    {
+      "id": "MV166",
+      "title": "南方乡村细雨田野",
+      "author": "@yangleiocx3",
+      "category": "纪录风景",
+      "tags": [
+        "场景:自然人文",
+        "光线:自然光",
+        "场景:雨天"
+      ],
+      "length": "15 s",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/documentary-landscape/MV166.md",
+      "x_url": "https://x.com/yangleiocx3/status/2106341712100532723"
+    },
+    {
+      "id": "MV167",
+      "title": "荒野建造类通用模板",
+      "author": "@starkljm",
+      "category": "纪录风景",
+      "tags": [
+        "场景:自然人文",
+        "光线:自然光"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/documentary-landscape/MV167.md",
+      "x_url": "https://x.com/starkljm/status/2115462631536689320"
+    },
+    {
+      "id": "MV168",
+      "title": "暴雨夜雪山垭口登山者",
+      "author": "@Leviwoyun",
+      "category": "纪录风景",
+      "tags": [
+        "场景:自然人文",
+        "光线:自然光",
+        "光线:夜景",
+        "场景:雨天",
+        "场景:雪景"
+      ],
+      "length": "15 s",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/documentary-landscape/MV168.md",
+      "x_url": "https://x.com/Leviwoyun/status/2115681567981080707"
+    },
+    {
+      "id": "MV169",
+      "title": "藏区古镇与黑牦牛",
+      "author": "@leaf_sanren",
+      "category": "纪录风景",
+      "tags": [
+        "场景:自然人文",
+        "光线:自然光"
+      ],
+      "length": "10 s",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/documentary-landscape/MV169.md",
+      "x_url": "https://x.com/leaf_sanren/status/2115780679669858611"
+    },
+    {
+      "id": "MV170",
+      "title": "西北高原牧民赶羊",
+      "author": "@leaf_sanren",
+      "category": "纪录风景",
+      "tags": [
+        "场景:自然人文",
+        "光线:自然光"
+      ],
+      "length": "10 s",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/documentary-landscape/MV170.md",
+      "x_url": "https://x.com/leaf_sanren/status/2115780679669858611"
+    },
+    {
+      "id": "MV171",
+      "title": "南方老渔港·夏日傍晚",
+      "author": "@RockTheWind",
+      "category": "纪录风景",
+      "tags": [
+        "场景:自然人文",
+        "光线:自然光"
+      ],
+      "length": "10 s",
+      "aspect": "4:3",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/documentary-landscape/MV171.md",
+      "x_url": "https://x.com/RockTheWind/status/2115990396207772036"
+    },
+    {
+      "id": "MV172",
+      "title": "萨赫勒黎明·牧人",
+      "author": "@LigtManTogo",
+      "category": "纪录风景",
+      "tags": [
+        "场景:自然人文",
+        "光线:自然光"
+      ],
+      "length": "10 s",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/documentary-landscape/MV172.md",
+      "x_url": "https://x.com/LigtManTogo/status/2116004346244796701"
+    },
+    {
+      "id": "MV173",
+      "title": "埃塞俄比亚老人人文特写",
+      "author": "@leaf_sanren",
+      "category": "纪录风景",
+      "tags": [
+        "场景:自然人文",
+        "光线:自然光",
+        "摄影机运动:特写"
+      ],
+      "length": "10 s",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/documentary-landscape/MV173.md",
+      "x_url": "https://x.com/leaf_sanren/status/2116033102573347229"
+    },
+    {
+      "id": "MV174",
+      "title": "江南银杏大道·深秋",
+      "author": "@RockTheWind",
+      "category": "纪录风景",
+      "tags": [
+        "场景:自然人文",
+        "光线:自然光"
+      ],
+      "length": "10 s",
+      "aspect": "4:3",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/documentary-landscape/MV174.md",
+      "x_url": "https://x.com/RockTheWind/status/2116498141826662402"
+    },
+    {
+      "id": "MV175",
+      "title": "河边野餐垫·石头 ASMR",
+      "author": "@DeepBlueX0",
+      "category": "ASMR",
+      "tags": [
+        "情绪:治愈",
+        "题材:ASMR"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/asmr/MV175.md",
+      "x_url": "https://x.com/DeepBlueX0/status/2115347819557261557"
+    },
+    {
+      "id": "MV176",
+      "title": "清宫夜雨荷塘 ASMR",
+      "author": "@DeepBlueX0",
+      "category": "ASMR",
+      "tags": [
+        "情绪:治愈",
+        "题材:ASMR",
+        "光线:夜景",
+        "场景:雨天"
+      ],
+      "length": "8 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/asmr/MV176.md",
+      "x_url": "https://x.com/DeepBlueX0/status/2116920472541536761"
+    },
+    {
+      "id": "MV177",
+      "title": "喜极而泣·纯色背景特写",
+      "author": "@jarvis11x",
+      "category": "电影故事",
+      "tags": [
+        "题材:电影",
+        "情绪:叙事",
+        "摄影机运动:特写"
+      ],
+      "length": "—",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/cinematic-story/MV177.md",
+      "x_url": "https://x.com/jarvis11x/status/2106617345418428515"
+    },
+    {
+      "id": "MV178",
+      "title": "搞笑动物名场面复刻",
+      "author": "@liangzhu_AI",
+      "category": "电影故事",
+      "tags": [
+        "题材:电影",
+        "情绪:叙事",
+        "情绪:搞笑"
+      ],
+      "length": "10 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/cinematic-story/MV178.md",
+      "x_url": "https://x.com/liangzhu_AI/status/2109858384359100641"
+    },
+    {
+      "id": "MV179",
+      "title": "大阪商业街·黄昏跟拍",
+      "author": "@Super_Nius",
+      "category": "电影故事",
+      "tags": [
+        "题材:电影",
+        "情绪:叙事",
+        "光线:黄昏",
+        "摄影机运动:跟拍"
+      ],
+      "length": "—",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/cinematic-story/MV179.md",
+      "x_url": "https://x.com/Super_Nius/status/2112961487107149929"
+    },
+    {
+      "id": "MV180",
+      "title": "小剧场演唱会·民谣独唱",
+      "author": "@RohoQinAI",
+      "category": "电影故事",
+      "tags": [
+        "题材:电影",
+        "情绪:叙事"
+      ],
+      "length": "15 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/cinematic-story/MV180.md",
+      "x_url": "https://x.com/RohoQinAI/status/2113586244538306739"
+    },
+    {
+      "id": "MV181",
+      "title": "清晨咖啡店",
+      "author": "@0xPasswd",
+      "category": "电影故事",
+      "tags": [
+        "题材:电影",
+        "情绪:叙事",
+        "光线:清晨",
+        "场景:咖啡馆"
+      ],
+      "length": "5 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/cinematic-story/MV181.md",
+      "x_url": "https://x.com/0xPasswd/status/2115025473969197399"
+    },
+    {
+      "id": "MV182",
+      "title": "万圣节 30 秒·三段",
+      "author": "@NeonScribe07",
+      "category": "长篇多clip",
+      "tags": [
+        "题材:长篇",
+        "转场:多段拼接"
+      ],
+      "length": "30 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/long-form/MV182.md",
+      "x_url": "https://x.com/NeonScribe07/status/2105686412179951984"
+    },
+    {
+      "id": "MV183",
+      "title": "90 年代港片打戏 60 秒",
+      "author": "@jarvis11x",
+      "category": "长篇多clip",
+      "tags": [
+        "题材:长篇",
+        "转场:多段拼接"
+      ],
+      "length": "10 s",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/long-form/MV183.md",
+      "x_url": "https://x.com/jarvis11x/status/2105693376636952754"
+    },
+    {
+      "id": "MV184",
+      "title": "iPhone 动态锁屏互动视频 29 秒",
+      "author": "@7998l201",
+      "category": "长篇多clip",
+      "tags": [
+        "题材:长篇",
+        "转场:多段拼接"
+      ],
+      "length": "29 s",
+      "aspect": "9:16",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/long-form/MV184.md",
+      "x_url": "https://x.com/7998l201/status/2105882755435557370"
+    },
+    {
+      "id": "MV185",
+      "title": "旗袍麻将 30 秒·8 镜",
+      "author": "@jarvis11x",
+      "category": "长篇多clip",
+      "tags": [
+        "题材:长篇",
+        "转场:多段拼接",
+        "题材:旗袍"
+      ],
+      "length": "30 s",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/long-form/MV185.md",
+      "x_url": "https://x.com/jarvis11x/status/2106034358821753092"
+    },
+    {
+      "id": "MV186",
+      "title": "桃花源记·国风动画脚本",
+      "author": "@linxiaobei888",
+      "category": "长篇多clip",
+      "tags": [
+        "题材:长篇",
+        "转场:多段拼接"
+      ],
+      "length": "6 min",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/long-form/MV186.md",
+      "x_url": "https://x.com/linxiaobei888/status/2114605592140537901"
+    },
+    {
+      "id": "MV187",
+      "title": "肉じゃが料理短片 60 秒（日文）",
+      "author": "@old_pgmrs_will",
+      "category": "长篇多clip",
+      "tags": [
+        "题材:长篇",
+        "转场:多段拼接"
+      ],
+      "length": "1 min",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/long-form/MV187.md",
+      "x_url": "https://x.com/old_pgmrs_will/status/2114714489174249503"
+    },
+    {
+      "id": "MV188",
+      "title": "画皮·聊斋短片",
+      "author": "@Lznnn1999",
+      "category": "长篇多clip",
+      "tags": [
+        "题材:长篇",
+        "转场:多段拼接"
+      ],
+      "length": "90 s",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/long-form/MV188.md",
+      "x_url": "https://x.com/Lznnn1999/status/2116207686471823399"
+    },
+    {
+      "id": "MV189",
+      "title": "2350 年醒来·科幻喜剧 POV",
+      "author": "@sandmrk",
+      "category": "长篇多clip",
+      "tags": [
+        "题材:长篇",
+        "转场:多段拼接",
+        "摄影机运动:POV第一视角"
+      ],
+      "length": "59 s",
+      "aspect": "3:4",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/long-form/MV189.md",
+      "x_url": "https://x.com/sandmrk/status/2116428925014339974"
+    },
+    {
+      "id": "MV190",
+      "title": "长滑板下坡·10 秒叠接",
+      "author": "@Kashiko_AIart",
+      "category": "长篇多clip",
+      "tags": [
+        "题材:长篇",
+        "转场:多段拼接",
+        "转场:叠接"
+      ],
+      "length": "10 s",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/long-form/MV190.md",
+      "x_url": "https://x.com/Kashiko_AIart/status/2116460269664670066"
+    },
+    {
+      "id": "MV191",
+      "title": "巨物治愈·夏日白日梦",
+      "author": "@sandmrk",
+      "category": "长篇多clip",
+      "tags": [
+        "题材:长篇",
+        "转场:多段拼接",
+        "情绪:治愈"
+      ],
+      "length": "58 s",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/long-form/MV191.md",
+      "x_url": "https://x.com/sandmrk/status/2116493818677878793"
+    },
+    {
+      "id": "MV192",
+      "title": "钟楼之城·白发女战士",
+      "author": "@sandmrk",
+      "category": "长篇多clip",
+      "tags": [
+        "题材:长篇",
+        "转场:多段拼接"
+      ],
+      "length": "59.3 s",
+      "aspect": "16:9",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/long-form/MV192.md",
+      "x_url": "https://x.com/sandmrk/status/2117490566892269752"
+    },
+    {
+      "id": "MV193",
+      "title": "火星生存 180 秒短片",
+      "author": "@ksky",
+      "category": "一句话指令",
+      "tags": [
+        "题材:一句话指令"
+      ],
+      "length": "3 min",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/one-liners/MV193.md",
+      "x_url": "https://x.com/ksky/status/2100490906436858353"
+    },
+    {
+      "id": "MV194",
+      "title": "斯里兰卡人说 Ayubowan（英文）",
+      "author": "@chenuka_j",
+      "category": "一句话指令",
+      "tags": [
+        "题材:一句话指令"
+      ],
+      "length": "—",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/one-liners/MV194.md",
+      "x_url": "https://x.com/chenuka_j/status/2102802573099143637"
+    },
+    {
+      "id": "MV195",
+      "title": "童话小镇骑自行车",
+      "author": "@EianLu",
+      "category": "一句话指令",
+      "tags": [
+        "题材:一句话指令",
+        "人物动作:骑行"
+      ],
+      "length": "—",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/one-liners/MV195.md",
+      "x_url": "https://x.com/EianLu/status/2103842716836872375"
+    },
+    {
+      "id": "MV196",
+      "title": "按帖子链接复刻天宫视频",
+      "author": "@jarvis11x",
+      "category": "一句话指令",
+      "tags": [
+        "题材:一句话指令"
+      ],
+      "length": "—",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/one-liners/MV196.md",
+      "x_url": "https://x.com/jarvis11x/status/2105515798915694902"
+    },
+    {
+      "id": "MV197",
+      "title": "替换视频里的人物",
+      "author": "@esrhengwu",
+      "category": "一句话指令",
+      "tags": [
+        "题材:一句话指令"
+      ],
+      "length": "—",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/one-liners/MV197.md",
+      "x_url": "https://x.com/esrhengwu/status/2106285591465955449"
+    },
+    {
+      "id": "MV198",
+      "title": "女大怼脸撒娇自拍",
+      "author": "@loyu266934",
+      "category": "一句话指令",
+      "tags": [
+        "题材:一句话指令",
+        "摄影机运动:自拍",
+        "情绪:撒娇"
+      ],
+      "length": "—",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/one-liners/MV198.md",
+      "x_url": "https://x.com/loyu266934/status/2107376078893543543"
+    },
+    {
+      "id": "MV199",
+      "title": "推文配图一键转视频",
+      "author": "@jarvis11x",
+      "category": "一句话指令",
+      "tags": [
+        "题材:一句话指令"
+      ],
+      "length": "—",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/one-liners/MV199.md",
+      "x_url": "https://x.com/jarvis11x/status/2108775744096604641"
+    },
+    {
+      "id": "MV200",
+      "title": "宋词系列 60 秒",
+      "author": "@PixelAigc",
+      "category": "一句话指令",
+      "tags": [
+        "题材:一句话指令"
+      ],
+      "length": "1 min",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/one-liners/MV200.md",
+      "x_url": "https://x.com/PixelAigc/status/2110023639806660635"
+    },
+    {
+      "id": "MV201",
+      "title": "参考图生成 3 分钟先导片",
+      "author": "@jarvis11x",
+      "category": "一句话指令",
+      "tags": [
+        "题材:一句话指令",
+        "题材:参考图驱动"
+      ],
+      "length": "3 min",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/one-liners/MV201.md",
+      "x_url": "https://x.com/jarvis11x/status/2113157755225669993"
+    },
+    {
+      "id": "MV202",
+      "title": "按抖音对标视频复刻 10 条",
+      "author": "@jarvis11x",
+      "category": "一句话指令",
+      "tags": [
+        "题材:一句话指令"
+      ],
+      "length": "—",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/one-liners/MV202.md",
+      "x_url": "https://x.com/jarvis11x/status/2115247017999958150"
+    },
+    {
+      "id": "MV203",
+      "title": "宋代女子清晨劳作",
+      "author": "@PixelAigc",
+      "category": "一句话指令",
+      "tags": [
+        "题材:一句话指令",
+        "光线:清晨"
+      ],
+      "length": "10 s",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/one-liners/MV203.md",
+      "x_url": "https://x.com/PixelAigc/status/2115605465040367620"
+    },
+    {
+      "id": "MV204",
+      "title": "前所未有的摩托车（英文）",
+      "author": "@Preda2005",
+      "category": "一句话指令",
+      "tags": [
+        "题材:一句话指令"
+      ],
+      "length": "—",
+      "aspect": "—",
+      "source": "https://github.com/apimodels/muse-video-prompts",
+      "license": "CC-BY-4.0（索引/标题/分类表，署名 apimodels.app）；提示词正文属原作者，未收录",
+      "github_file": "https://github.com/apimodels/muse-video-prompts/blob/main/prompts/one-liners/MV204.md",
+      "x_url": "https://x.com/Preda2005/status/2117725540727861333"
+    },
+    {
+      "id": "SELF01",
+      "title": "煎蛋声→雨声声音相似性转场（自研实测）",
+      "author": "@sun/Muse",
+      "category": "自研经验",
+      "tags": [
+        "转场:声音转场",
+        "场景:厨房到雨天"
+      ],
+      "length": "—",
+      "aspect": "9:16",
+      "source": "lessons/10-transition-sound",
+      "license": "自研",
+      "github_file": "未知（自研经验）",
+      "x_url": "未知（自研经验）"
+    },
+    {
+      "id": "SELF02",
+      "title": "同构图定妆照年龄叠化（自研实测）",
+      "author": "@sun/Muse",
+      "category": "自研经验",
+      "tags": [
+        "转场:叠化",
+        "情绪:时间流逝",
+        "光线:同构图"
+      ],
+      "length": "—",
+      "aspect": "9:16",
+      "source": "lessons/07-age-morph-post",
+      "license": "自研",
+      "github_file": "未知（自研经验）",
+      "x_url": "未知（自研经验）"
+    }
+  ]
+}

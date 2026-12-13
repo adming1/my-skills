@@ -1,0 +1,26 @@
+{
+  "project": "",
+  "genre": "",
+  "stage": "创意讨论",
+  "created": "",
+  "updated": "",
+  "budget": {
+    "planned_clips": 0,
+    "used_clips": 0,
+    "retake_reserve": 0
+  },
+  "assets": [],
+  "shots": [
+    {
+      "id": "S01",
+      "status": "待分镜",
+      "file": "",
+      "approved_range_frames": null,
+      "dialogue": "",
+      "notes": ""
+    }
+  ],
+  "pending_review": [],
+  "open_issues": [],
+  "lessons": []
+}

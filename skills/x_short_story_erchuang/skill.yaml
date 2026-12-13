@@ -1,0 +1,31 @@
+name: x_short_story_erchuang
+title: X Short Story Erchuang
+description: Rewrite X short story素材 into a fresh main post and comment with a changed angle and payoff when the user sends素材 or asks for 二创.
+category: Writing
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:7ffc20c8-bfad-4cfd-9530-af66931d7c69
+  - message:3f4c15a3-1f04-4fd3-9033-43130a73864b
+  - message:a9a6d9f4-02fd-4803-a2a1-6e7c597a9b7c
+  - message:35ecb5fa-8a21-44a2-8e2f-6f39613e9d9a
+  - message:45455503-31ea-444f-bbc3-038e99dd3b9f
+  - message:8cde66c0-ab4e-4932-aa0a-bb8a75562e9f
+  - message:5d1a3b6f-5c58-4ec0-acd8-19b09769350b
+  - message:42828972-552c-4ab6-a9e0-24dc06fff631
+  - message:6896f7f6-6e4d-4151-9d9d-e9ae5d4e40a2
+  - message:ae777797-e0fb-4b05-baf0-7443d32a3444
+  - message:cc7356e7-cf0c-46f1-afbb-9942636b1543
+  - message:fa63dc06-6da7-4e7d-9cfd-3bc0438dd58f
+  - message:79296a11-de1c-486f-9ce0-c8b0b692ce53
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the window, user correction turns for lost warm story flavor, unanswered main post suspense, unclear opening situation, copied iconic detail or folded list suspense fall to at most one per ten delivered drafts, with no correction that restores the blanket payoff change for warm stories.
+    window_days: 14
+  needs_review: false
+  rationale: The published skill forces a new payoff landing in every draft and a concrete scene action opening. New corrections show that blanket rule harms warm stories, where the user said the rewrite lost the original flavor and approved a version that kept the skeleton and changed only names and numbers. The same window shows main post suspense not answered by the comment first sentence, openings that enter a scene before the situation and relationship are clear, iconic details copied instead of rewritten in human words, list posts too long to show the suspense line after folding, and factual AI drafts that needed source checks before writing. This update splits warm and face slap handling, requires the comment first sentence to answer the main post suspense with the same speaker action or prop, states the situation before the scene, rewrites iconic details, compresses list posts and checks real world facts before drafting.
+  review_after: 2026-12-24T05:36:29.382578+00:00
+  reviewed_at: 2026-12-10T05:36:29.382578+00:00
+  run_id: sirun_24a006e0617941f6b0b76d96cfe542cb
