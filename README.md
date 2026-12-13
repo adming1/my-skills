@@ -16,3 +16,4 @@
 
 - [de-ai-writing](https://github.com/makarkee/de-ai-writing/blob/main/skills/de-ai-writing/SKILL.md) — 中文去AI味检测与改写，有用四条已并入二创技能
 - [lieflat-less-ai-tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone) — 基于520万字语料统计的去AI味技能，CC BY-NC 4.0，商业使用需授权，只学方法不复制
+- [sepia](https://github.com/Nanako0129/sepia) — 从叙事架构层去AI味，MIT；有用几点已并入二创技能
