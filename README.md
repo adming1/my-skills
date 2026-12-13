@@ -11,3 +11,8 @@
 ## 说明
 
 每个技能一个文件夹，入口都是 `SKILL.md`。方法来自实战复盘和公开资料的思路提炼，不照搬他人原文。
+
+## 参考收藏（别人的技能，只存链接不复制）
+
+- [de-ai-writing](https://github.com/makarkee/de-ai-writing/blob/main/skills/de-ai-writing/SKILL.md) — 中文去AI味检测与改写，有用四条已并入二创技能
+- [lieflat-less-ai-tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone) — 基于520万字语料统计的去AI味技能，CC BY-NC 4.0，商业使用需授权，只学方法不复制
