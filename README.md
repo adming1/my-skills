@@ -20,3 +20,4 @@
 - `skills/qu_ai_wei` — 去AI味自用总结：三层检查（叙事架构、篇章推进、措辞句法），提炼自上面三个参考技能
 - [hyperframes](https://github.com/heygen-com/hyperframes) — HeyGen 开源视频剪辑工具，写 HTML 渲 MP4，字幕标题动画，Apache 2.0 免费
 - [voicebox](https://github.com/jamiepine/voicebox) — 免费开源声音软件，本地配音克隆声音，中文支持
+- [dasheng-muse-skills](https://github.com/dasheng-muse/dasheng-muse-skills) — 大圣的 Muse 技能集，已装 video_remake_1to1（爆款视频1:1复刻）、fixed_character_segmented_video（固定人物分段）、viral_video_remake
