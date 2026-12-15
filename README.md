@@ -18,3 +18,5 @@
 - [lieflat-less-ai-tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone) — 基于520万字语料统计的去AI味技能，CC BY-NC 4.0，商业使用需授权，只学方法不复制
 - [sepia](https://github.com/Nanako0129/sepia) — 从叙事架构层去AI味，MIT；有用几点已并入二创技能
 - `skills/qu_ai_wei` — 去AI味自用总结：三层检查（叙事架构、篇章推进、措辞句法），提炼自上面三个参考技能
+- [hyperframes](https://github.com/heygen-com/hyperframes) — HeyGen 开源视频剪辑工具，写 HTML 渲 MP4，字幕标题动画，Apache 2.0 免费
+- [voicebox](https://github.com/jamiepine/voicebox) — 免费开源声音软件，本地配音克隆声音，中文支持
